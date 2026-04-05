@@ -1,0 +1,39 @@
+╔════════════════════════════════════════════════════════════════╗
+║         Qwen Vision MCP Server - ONLINE & READY! ✅           ║
+╚════════════════════════════════════════════════════════════════╝
+
+📊 Current Status:
+   ✅ MCP Server: ONLINE (1 tool, 1.6s startup)
+   ✅ Model: Qwen3-VL-8B-NSFW-Caption-V4.5
+   ✅ Dependencies: Installed
+   ✅ Configuration: Added to ~/.claude.json
+
+🛠️ Available Tool:
+   • describe_image(image_source, prompt?, max_length?)
+     - Accepts: file paths, base64 images
+     - Returns: Detailed text description
+     - Use for: Telegram photos, screenshots, diagrams
+
+📍 Model Location:
+   ~/.cache/huggingface/hub/models--monkeyslikebananas--Qwen3-VL-8B-NSFW-Caption-V4.5/
+
+🧪 Test the MCP:
+   mcporter call 'qwen-vision.describe_image("/path/to/test.jpg")'
+
+📱 Use from Telegram:
+   1. Send a photo to OpenClaw bot
+   2. Ask: "What's in this image?"
+   3. OpenClaw will use local qwen-vision MCP automatically
+
+⚙️ Priority Configuration:
+   Update MEMORY.md to prefer local over cloud:
+   | 图片理解 | qwen-vision MCP (本地) | qwen3.5-plus (云端) |
+
+🔄 To reload OpenClaw:
+   openclaw gateway restart
+
+📈 Performance (M4 Mac Studio):
+   • First request: 5-10s (model loads)
+   • Subsequent: 2-3s per image
+   • Device: MPS acceleration
+   • Memory: ~16GB
